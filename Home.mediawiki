@@ -1,1 +1,13 @@
-Finance è dedicata alla descrizione teorica di un portafoglio finanziario 
+Finance è dedicata alla descrizione teorica di un portafoglio finanziario
+Il portafoglio è costruito sulla base di circa un 80/20.
+Contiene diversi strumenti finanziari per ottimizzare il rischio in base all'utente modello.
+
+Schematicamente le componenti del portafoglio possono essere suddivise in quattro sottocomponenti in base alla durata prevista dell'investimento e conseguentemente alla sua durata.
+
+
+[[componente a breve termine]]
+[[componente a medio termine]]
+[[componente a lungo termine]]
+[[componente perpetua]]
+
+ 
