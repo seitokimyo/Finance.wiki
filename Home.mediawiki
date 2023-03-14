@@ -6,8 +6,8 @@ Schematicamente le componenti del portafoglio possono essere suddivise in quattr
 
 
 [[componente a breve termine]]<br>
-[componente a medio termine]<br>
-[componente a lungo termine]<br>
-[componente perpetua]<br>
+[[componente a medio termine]]<br>
+[[componente a lungo termine]]<br>
+[[componente perpetua]]<br>
 
  
