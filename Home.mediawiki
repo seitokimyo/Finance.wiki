@@ -5,7 +5,7 @@ Contiene diversi strumenti finanziari per ottimizzare il rischio in base all'ute
 Schematicamente le componenti del portafoglio possono essere suddivise in quattro sottocomponenti in base alla durata prevista dell'investimento e conseguentemente alla sua durata.
 
 
-[componente a breve termine]<br>
+[[componente a breve termine]]<br>
 [componente a medio termine]<br>
 [componente a lungo termine]<br>
 [componente perpetua]<br>
